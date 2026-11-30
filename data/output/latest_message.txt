@@ -1,17 +1,25 @@
-AMFI TER changes for 29 Nov 2026
+AMFI TER changes for 30 Nov 2026
 
-Regular plan: 4 scheme(s) changed
-- HDFC Large Cap Fund: 1.28% -> 1.29% (+0.01)
-- HDFC Pharma and Healthcare Fund: 1.63% -> 1.62% (-0.01)
-- HDFC Value Fund: 1.52% -> 1.51% (-0.01)
-- Invesco India Manufacturing Fund: 2.02% -> 2.03% (+0.01)
+Regular plan: 9 scheme(s) changed
+- Axis Quant Fund: 2.00% -> 2.01% (+0.01)
+- Axis Momentum Fund: 1.97% -> 1.98% (+0.01)
+- Axis Aggressive Hybrid Fund: 1.81% -> 1.82% (+0.01)
+- Axis Conservative Hybrid Fund: 1.85% -> 1.84% (-0.01)
+- Bandhan Value Fund: 1.49% -> 1.50% (+0.01)
+- Groww Small Cap Fund: 1.89% -> 1.88% (-0.01)
+- Mirae Asset Short Term Fund: 0.87% -> 0.86% (-0.01)
+- Mirae Asset Large Cap Fund: 1.29% -> 1.30% (+0.01)
+- Mirae Asset Balanced Advantage Fund: 1.73% -> 1.74% (+0.01)
 
-Direct plan: 8 scheme(s) changed
-- Edelweiss Silver ETF Fund of Fund: 0.10% -> 0.09% (-0.01)
-- HDFC Large Cap Fund: 0.80% -> 0.81% (+0.01)
-- HDFC Pharma and Healthcare Fund: 0.75% -> 0.74% (-0.01)
-- HDFC Value Fund: 0.86% -> 0.85% (-0.01)
-- Invesco India Manufacturing Fund: 0.76% -> 0.77% (+0.01)
-- Invesco India Nifty G-sec Jul 2027 Index Fund: 0.13% -> 0.12% (-0.01)
-- Invesco India BSE Sensex Index Fund: 0.15% -> 0.16% (+0.01)
-- Sundaram Long Term Tax Advantage Fund Series IV: 0.79% -> 0.78% (-0.01)
+Direct plan: 11 scheme(s) changed
+- Axis Quant Fund: 0.81% -> 0.82% (+0.01)
+- Axis Momentum Fund: 0.75% -> 0.76% (+0.01)
+- Axis Aggressive Hybrid Fund: 0.92% -> 0.93% (+0.01)
+- Bandhan Multi Cap Fund: 0.54% -> 0.55% (+0.01)
+- Bandhan Value Fund: 0.61% -> 0.62% (+0.01)
+- Bandhan Aggressive Hybrid Passive FOF: 0.04% -> 0.05% (+0.01)
+- Bandhan Multi-Asset Passive FOF: 0.03% -> 0.04% (+0.01)
+- Groww Small Cap Fund: 0.47% -> 0.46% (-0.01)
+- Mirae Asset Great Consumer Fund: 0.43% -> 0.44% (+0.01)
+- Mirae Asset Banking and Financial Services Fund: 0.55% -> 0.56% (+0.01)
+- Union Gilt Fund: 0.55% -> 0.54% (-0.01)
