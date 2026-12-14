@@ -1,7 +1,37 @@
-AMFI TER changes for 13 Dec 2026
+AMFI TER changes for 14 Dec 2026
 
-Regular plan: 0 scheme(s) changed
+Regular plan: 33 scheme(s) changed
+- Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund): 0.31% -> 0.27% (-0.04)
+- SBI Gilt Fund: 0.81% -> 0.83% (+0.02)
+- DSP Floating Interest Rates Fund: 0.43% -> 0.45% (+0.02)
+- Aditya Birla Sun Life Manufacturing Equity Fund: 1.83% -> 1.82% (-0.01)
+- Axis Large Cap Fund: 1.33% -> 1.32% (-0.01)
+- Axis Value Fund: 1.75% -> 1.74% (-0.01)
+- Bandhan Mid Cap Fund: 1.69% -> 1.68% (-0.01)
+- Axis Quant Fund: 2.02% -> 2.01% (-0.01)
+- Axis Multicap Fund: 1.46% -> 1.45% (-0.01)
+- HDFC Flexi Cap Fund: 1.07% -> 1.06% (-0.01)
+- HDFC Large Cap Fund: 1.29% -> 1.28% (-0.01)
+- HDFC Housing Opportunities Fund: 1.89% -> 1.88% (-0.01)
+- HSBC Large Cap Fund: 1.76% -> 1.77% (+0.01)
+- ICICI Prudential Contra Fund: 1.74% -> 1.73% (-0.01)
+- ICICI Prudential Flexi Cap Fund: 1.36% -> 1.35% (-0.01)
+... and 18 more (see the CSV in data/output)
 
-Direct plan: 0 scheme(s) changed
-
-2200 new scheme(s) listed, for example: 360 ONE OVERNIGHT FUND; 360 ONE Dynamic Term Fund; 360 ONE Liquid Fund; 360 ONE ELSS Tax Saver Nifty 50 Index Fund; 360 ONE FLEXICAP FUND
+Direct plan: 34 scheme(s) changed
+- Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund): 0.12% -> 0.08% (-0.04)
+- SBI Gilt Fund: 0.40% -> 0.42% (+0.02)
+- Axis Multicap Fund: 0.57% -> 0.56% (-0.01)
+- Axis Large Cap Fund: 0.62% -> 0.61% (-0.01)
+- Axis Quant Fund: 0.83% -> 0.82% (-0.01)
+- Axis India Manufacturing Fund: 0.60% -> 0.59% (-0.01)
+- Canara Robeco Multi Asset Allocation Fund: 0.63% -> 0.64% (+0.01)
+- Carnelian Small Cap Fund: 0.79% -> 0.78% (-0.01)
+- Axis Value Fund: 0.58% -> 0.57% (-0.01)
+- Bandhan Aggressive Hybrid Passive FOF: 0.05% -> 0.04% (-0.01)
+- HDFC Flexi Cap Fund: 0.56% -> 0.55% (-0.01)
+- HDFC Large Cap Fund: 0.81% -> 0.80% (-0.01)
+- HDFC Housing Opportunities Fund: 1.15% -> 1.14% (-0.01)
+- HSBC Large Cap Fund: 1.00% -> 1.01% (+0.01)
+- ICICI Prudential Contra Fund: 0.65% -> 0.64% (-0.01)
+... and 19 more (see the CSV in data/output)
