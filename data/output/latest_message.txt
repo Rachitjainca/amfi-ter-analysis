@@ -1,15 +1,39 @@
-AMFI TER changes for 21 Dec 2026
+AMFI TER changes for 22 Dec 2026
 
-Regular plan: 4 scheme(s) changed
-- Bandhan Innovation Fund: 1.64% -> 1.63% (-0.01)
-- Bandhan Infrastructure Fund: 1.83% -> 1.84% (+0.01)
-- HDFC Pharma and Healthcare Fund: 1.61% -> 1.60% (-0.01)
-- HDFC Aggressive Hybrid Fund: 1.40% -> 1.39% (-0.01)
+Regular plan: 70 scheme(s) changed
+- Bandhan Multi-Asset Passive FOF: 0.27% -> 0.46% (+0.19)
+- Kotak Nifty PSU Bank ETF: 0.42% -> 0.35% (-0.07)
+- Kotak Nifty Bank ETF: 0.13% -> 0.09% (-0.04)
+- Kotak Fixed Maturity Plan Series 336: 0.13% -> 0.16% (+0.03)
+- Kotak Healthcare Fund: 1.89% -> 1.87% (-0.02)
+- Axis Business Cycles Fund: 1.74% -> 1.75% (+0.01)
+- Bajaj Finserv Flexi Cap Fund: 1.49% -> 1.50% (+0.01)
+- Bajaj Finserv Large & Mid Cap Fund: 1.70% -> 1.71% (+0.01)
+- Baroda BNP Paribas Balanced Hybrid Fund: 1.75% -> 1.74% (-0.01)
+- Axis Aggressive Hybrid Fund: 1.81% -> 1.82% (+0.01)
+- Axis Momentum Fund: 1.97% -> 1.98% (+0.01)
+- Franklin Asian Equity Fund: 1.97% -> 1.96% (-0.01)
+- Carnelian Small Cap Fund: 1.91% -> 1.90% (-0.01)
+- Bandhan Innovation Fund: 1.63% -> 1.64% (+0.01)
+- ICICI Prudential Flexi Cap Fund: 1.35% -> 1.36% (+0.01)
+... and 55 more (see the CSV in data/output)
 
-Direct plan: 6 scheme(s) changed
-- Bandhan Innovation Fund: 0.51% -> 0.50% (-0.01)
-- Bandhan Infrastructure Fund: 0.83% -> 0.84% (+0.01)
-- Bandhan Conservative Hybrid Passive FOF: 0.04% -> 0.03% (-0.01)
-- Bandhan Multi-Asset Passive FOF: 0.04% -> 0.03% (-0.01)
-- HDFC Pharma and Healthcare Fund: 0.73% -> 0.72% (-0.01)
-- HDFC Aggressive Hybrid Fund: 0.90% -> 0.89% (-0.01)
+Direct plan: 85 scheme(s) changed
+- Axis ELSS- Tax Saver Fund: 0.72% -> 0.67% (-0.05)
+- Axis Focused Fund: 0.73% -> 0.68% (-0.05)
+- Axis Aggressive Hybrid Fund: 0.92% -> 0.87% (-0.05)
+- Axis Retirement Fund - Conservative Plan: 1.07% -> 1.02% (-0.05)
+- Axis Children's Fund: 1.18% -> 1.13% (-0.05)
+- Axis Retirement Fund - Aggressive Plan: 0.98% -> 0.94% (-0.04)
+- Bandhan Multi Asset Allocation Fund: 0.47% -> 0.50% (+0.03)
+- Axis Midcap Fund: 0.48% -> 0.51% (+0.03)
+- Axis Retirement Fund - Dynamic Plan: 1.07% -> 1.04% (-0.03)
+- Kotak Multi Asset Allocation Fund: 0.44% -> 0.47% (+0.03)
+- Axis Multi Asset Allocation Fund: 0.67% -> 0.64% (-0.03)
+- Bandhan Financial Services Fund: 0.69% -> 0.71% (+0.02)
+- Axis Equity Savings Fund: 0.97% -> 0.95% (-0.02)
+- Axis ESG Integration Strategy Fund: 1.18% -> 1.16% (-0.02)
+- Kotak Consumption Fund: 0.57% -> 0.59% (+0.02)
+... and 70 more (see the CSV in data/output)
+
+1 new scheme(s) listed, for example: Mirae Asset MSCI India Capital Markets Select ETF
