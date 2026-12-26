@@ -1,39 +1,18 @@
-AMFI TER changes for 25 Dec 2026
+AMFI TER changes for 26 Dec 2026
 
-Regular plan: 61 scheme(s) changed
-- Nippon India Gold Savings Fund: 0.21% -> 0.18% (-0.03)
-- UTI Medium to Long Term Fund: 1.39% -> 1.37% (-0.02)
-- Aditya Birla Sun Life Pharma and Healthcare Fund: 1.86% -> 1.85% (-0.01)
-- Aditya Birla Sun Life Manufacturing Equity Fund: 1.83% -> 1.82% (-0.01)
-- Aditya Birla Sun Life Infrastructure Fund: 1.86% -> 1.85% (-0.01)
-- Axis ESG Integration Strategy Fund: 1.91% -> 1.92% (+0.01)
-- Axis Quant Fund: 2.02% -> 2.03% (+0.01)
-- Axis Innovation Fund: 1.81% -> 1.82% (+0.01)
-- Axis Multi-Asset Omni FOF: 1.00% -> 0.99% (-0.01)
-- Bajaj Finserv Flexi Cap Fund: 1.49% -> 1.50% (+0.01)
-- Bajaj Finserv Balanced Advantage Fund: 1.86% -> 1.87% (+0.01)
-- Aditya Birla Sun Life Digital India Fund: 1.63% -> 1.62% (-0.01)
-- Axis Flexi Cap Fund: 1.45% -> 1.46% (+0.01)
-- Edelweiss Flexi Cap Fund: 1.63% -> 1.64% (+0.01)
-- Edelweiss Technology Fund: 2.00% -> 2.01% (+0.01)
-... and 46 more (see the CSV in data/output)
+Regular plan: 7 scheme(s) changed
+- Mirae Asset Balanced Advantage Fund: 1.74% -> 1.73% (-0.01)
+- TATA MULTICAP FUND: 1.63% -> 1.64% (+0.01)
+- TATA DIVIDEND YIELD FUND: 1.86% -> 1.87% (+0.01)
+- TATA FLEXI CAP FUND: 1.63% -> 1.64% (+0.01)
+- TATA LARGE CAP FUND: 1.67% -> 1.68% (+0.01)
+- TATA ETHICAL FUND: 1.61% -> 1.62% (+0.01)
+- TATA RETIREMENT SAVINGS FUND-PROGRESSIVE PLAN: 1.72% -> 1.73% (+0.01)
 
-Direct plan: 49 scheme(s) changed
-- Axis Silver Fund of Fund: 0.11% -> 0.20% (+0.09)
-- Nippon India Gold Savings Fund: 0.10% -> 0.07% (-0.03)
-- UTI Medium to Long Term Fund: 1.10% -> 1.08% (-0.02)
-- Aditya Birla Sun Life Small Cap Fund: 0.75% -> 0.74% (-0.01)
-- Aditya Birla Sun Life Manufacturing Equity Fund: 1.03% -> 1.02% (-0.01)
-- Axis ESG Integration Strategy Fund: 1.16% -> 1.17% (+0.01)
-- Axis Quant Fund: 0.83% -> 0.84% (+0.01)
-- Axis Flexi Cap Fund: 0.61% -> 0.62% (+0.01)
-- Aditya Birla Sun Life Quant Fund: 0.66% -> 0.65% (-0.01)
-- Canara Robeco Manufacturing Fund: 0.74% -> 0.75% (+0.01)
-- Canara Robeco Balanced Advantage Fund: 0.75% -> 0.76% (+0.01)
-- Franklin India Flexi Cap Fund: 0.73% -> 0.74% (+0.01)
-- Franklin India Technology Fund: 0.92% -> 0.93% (+0.01)
-- Franklin India Aggressive Hybrid Fund: 0.75% -> 0.76% (+0.01)
-- HDFC Dividend Yield Fund: 0.70% -> 0.71% (+0.01)
-... and 34 more (see the CSV in data/output)
-
-3 new scheme(s) listed, for example: Bandhan Fixed Maturity Plan (FMP) - Series 222 (77 days); INVESCO INDIA NIFTY IT ETF; SBI MSCI India ETF
+Direct plan: 6 scheme(s) changed
+- Edelweiss Silver ETF Fund of Fund: 0.09% -> 0.10% (+0.01)
+- Sundaram Long Term Tax Advantage Fund Series IV: 0.78% -> 0.79% (+0.01)
+- TATA DIVIDEND YIELD FUND: 0.56% -> 0.57% (+0.01)
+- TATA RESOURCES & ENERGY FUND: 0.61% -> 0.62% (+0.01)
+- TATA BALANCED ADVANTAGE FUND: 0.51% -> 0.52% (+0.01)
+- TATA RETIREMENT SAVINGS FUND-MODERATE PLAN: 0.57% -> 0.58% (+0.01)
