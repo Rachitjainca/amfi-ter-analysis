@@ -1,18 +1,8 @@
-AMFI TER changes for 26 Dec 2026
+AMFI TER changes for 27 Dec 2026
 
-Regular plan: 7 scheme(s) changed
-- Mirae Asset Balanced Advantage Fund: 1.74% -> 1.73% (-0.01)
-- TATA MULTICAP FUND: 1.63% -> 1.64% (+0.01)
-- TATA DIVIDEND YIELD FUND: 1.86% -> 1.87% (+0.01)
-- TATA FLEXI CAP FUND: 1.63% -> 1.64% (+0.01)
-- TATA LARGE CAP FUND: 1.67% -> 1.68% (+0.01)
-- TATA ETHICAL FUND: 1.61% -> 1.62% (+0.01)
-- TATA RETIREMENT SAVINGS FUND-PROGRESSIVE PLAN: 1.72% -> 1.73% (+0.01)
+Regular plan: 1 scheme(s) changed
+- Invesco India Nifty 50 Exchange Traded Fund: 0.08% -> 0.09% (+0.01)
 
-Direct plan: 6 scheme(s) changed
-- Edelweiss Silver ETF Fund of Fund: 0.09% -> 0.10% (+0.01)
-- Sundaram Long Term Tax Advantage Fund Series IV: 0.78% -> 0.79% (+0.01)
-- TATA DIVIDEND YIELD FUND: 0.56% -> 0.57% (+0.01)
-- TATA RESOURCES & ENERGY FUND: 0.61% -> 0.62% (+0.01)
-- TATA BALANCED ADVANTAGE FUND: 0.51% -> 0.52% (+0.01)
-- TATA RETIREMENT SAVINGS FUND-MODERATE PLAN: 0.57% -> 0.58% (+0.01)
+Direct plan: 2 scheme(s) changed
+- Invesco India Consumption Fund: 0.74% -> 0.73% (-0.01)
+- Invesco India BSE Sensex Index Fund: 0.16% -> 0.15% (-0.01)
