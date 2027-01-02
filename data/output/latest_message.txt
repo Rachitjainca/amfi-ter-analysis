@@ -1,2 +1,7 @@
-AMFI TER changes for 01 Jan 2027
-No base TER changes since the previous run.
+AMFI TER changes for 02 Jan 2027
+
+Regular plan: 0 scheme(s) changed
+
+Direct plan: 0 scheme(s) changed
+
+920 new scheme(s) listed, for example: Abakkus Liquid Fund; Abakkus Flexi Cap Fund; Abakkus Large & Mid Cap Fund; Abakkus Small Cap Fund; Abakkus Dynamic Asset Allocation Fund
